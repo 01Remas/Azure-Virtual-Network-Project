@@ -23,41 +23,42 @@ The network represents a small company environment with two subnets, each associ
 * Resource Group: RG-Azure-VNet-Project
 * Virtual Network: VNet-Office
 * Address Space: 10.0.0.0/16
-
+  
 **Network Configuration**
+| Component | Configuration |
+|---|---|
+| Web Subnet | 10.0.1.0/24 |
+| Management Subnet | 10.0.2.0/24 |
+| Web NSG | NSG-Web |
+| Management NSG | NSG-Management |
 
-Component	Configuration
-Web Subnet	10.0.1.0/24
-Management Subnet	10.0.2.0/24
-Web NSG	NSG-Web
-Management NSG	NSG-Management
+## Implementation
+1. Created an Azure Resource Group.
+2. Created and configured a Virtual Network.
+3. Defined the IPv4 address space.
+4. Created two subnets.
+5. Created two Network Security Groups.
+6. Associated each NSG with its corresponding subnet.
+7. Reviewed inbound and outbound security rules.
+8. Created a network architecture diagram.
 
-**Implementation** 
- 1. Azure Virtual Networking<br>
- 2.  IPv4 Addressing and Subnetting<br>
- 3.  Network Security Groups (NSGs)<br>
- 4.  Cloud Network Configuration<br>
- 5.  Azure Resource Management<br>
+## Network Components
 
-**Network Components**
+**Resource Group**
 
-* Resource Group
+Organizes and manages related Azure resources.
 
-* Organizes and manages related Azure resources.
+**Virtual Network**
 
-* Virtual Network
+Provides a private networking environment for Azure resources.
 
-* Provides a private networking environment for Azure resources.
+**Subnets**
 
-*  Subnets
+Divide the virtual network into smaller network segments.
 
-* Divide the virtual network into smaller network segments.
+**Network Security Groups**
 
-* Network Security Groups
-
-* Control inbound and outbound network traffic through security rules.
-
-* Network Architecture
+Control inbound and outbound network traffic through security rules.
 
 **The virtual network contains two subnets:**
 
