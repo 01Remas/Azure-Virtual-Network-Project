@@ -6,7 +6,7 @@ This project demonstrates the creation and configuration of an Azure Virtual Net
 
 The network represents a small company environment with two subnets, each associated with a separate Network Security Group (NSG).
 
-Project Objectives
+**Project Objectives**
 
 * Understand Azure Virtual Networks.
 * Create and organize Azure Resource Groups.
@@ -15,7 +15,7 @@ Project Objectives
 * Associate NSGs with the appropriate subnets.
 * Document the network architecture.
 
-Environment
+**Environment**
 
 * Cloud Platform: Microsoft Azure
 * Subscription: Azure for Students
@@ -24,7 +24,7 @@ Environment
 * Virtual Network: VNet-Office
 * Address Space: 10.0.0.0/16
 
-Network Configuration
+**Network Configuration**
 
 Component	Configuration
 Web Subnet	10.0.1.0/24
@@ -32,45 +32,41 @@ Management Subnet	10.0.2.0/24
 Web NSG	NSG-Web
 Management NSG	NSG-Management
 
-Implementation
+**Implementation** 
+ 1. Azure Virtual Networking<br>
+ 2.  IPv4 Addressing and Subnetting<br>
+ 3.  Network Security Groups (NSGs)<br>
+ 4.  Cloud Network Configuration<br>
+ 5.  Azure Resource Management<br>
 
-1. Created an Azure Resource Group.
-2. Created and configured a Virtual Network.
-3. Defined the IPv4 address space.
-4. Created two subnets.
-5. Created two Network Security Groups.
-6. Associated each NSG with its corresponding subnet.
-7. Reviewed inbound and outbound security rules.
-8. Created a network architecture diagram.
+**Network Components**
 
-Network Components
+* Resource Group
 
-Resource Group
+* Organizes and manages related Azure resources.
 
-Organizes and manages related Azure resources.
+* Virtual Network
 
-Virtual Network
+* Provides a private networking environment for Azure resources.
 
-Provides a private networking environment for Azure resources.
+*  Subnets
 
-Subnets
+* Divide the virtual network into smaller network segments.
 
-Divide the virtual network into smaller network segments.
+* Network Security Groups
 
-Network Security Groups
+* Control inbound and outbound network traffic through security rules.
 
-Control inbound and outbound network traffic through security rules.
+* Network Architecture
 
-Network Architecture
-
-The virtual network contains two subnets:
+**The virtual network contains two subnets:**
 
 * Web-Subnet: 10.0.1.0/24
 * Management-Subnet: 10.0.2.0/24
 
 Each subnet is associated with its own Network Security Group.
 
-Skills Gained
+**Skills Gained**
 
 * Microsoft Azure Fundamentals
 * Virtual Network Configuration
@@ -80,11 +76,7 @@ Skills Gained
 * Azure Resource Management
 * Technical Documentation
 
-Screenshots
-
-All project screenshots are available below. Click on any link to view the corresponding screenshot.
-
-Screenshots
+**Screenshots**
 The following screenshots demonstrate the Azure Virtual Network configuration performed during this project.
 
 - [View Resource Group](Screenshots/Resource-Group.png)
@@ -96,5 +88,5 @@ The following screenshots demonstrate the Azure Virtual Network configuration pe
 - [View NSG Outbound Rules](Screenshots/NSG-Outbound-Rules.png)
 - [View Network Architecture Diagram](Screenshots/08-Azure-VNet-Network-Diagram.png)<br>
 
-Conclusion<br>
+**Conclusion**<br>
 This project provided practical experience in creating and organizing Azure network resources, configuring subnets, associating Network Security Groups, and understanding cloud network security.
